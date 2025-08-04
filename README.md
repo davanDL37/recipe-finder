@@ -1,5 +1,1 @@
-# Firebase Studio
-
-This is a NextJS starter in Firebase Studio.
-
-To get started, take a look at src/app/page.tsx.
+This project, named "FridgeFeast", is an app that generates recipe ideas based on ingredients provided by the user. It uses AI for creative dish suggestions and has an interactive user interface for ingredient input and display. The app will also show step-by-step instructions and nutritional information for the generated recipes. The design emphasizes a vibrant and engaging user experience with a color scheme of vibrant orange, dark desaturated orange, and analogous yellow, custom icons, and subtle animations.
